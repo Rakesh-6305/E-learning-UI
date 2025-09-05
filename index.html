@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rakesh — E-Learning UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+  <header class="topbar">
+    <div class="brand">Rakesh</div>
+    <nav class="nav">
+      <button class="nav-btn" data-target="home">Home</button>
+      <button class="nav-btn" data-target="courses">Courses</button>
+      <button class="nav-btn" data-target="profile">Profile</button>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" title="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <h1>Welcome to Rakesh CodTech</h1>
+        <p>Build skills, track progress and learn with embedded video lessons.</p>
+        <div class="hero-cta">
+          <button id="startBtn" class="primary">Browse Courses</button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>Course Listing</h3>
+          <p>Explore curated courses with clear lesson structure.</p>
+        </div>
+        <div class="feature">
+          <h3>Progress Tracking</h3>
+          <p>Mark lessons complete and view progress across courses.</p>
+        </div>
+        <div class="feature">
+          <h3>Video Lessons</h3>
+          <p>Watch embedded videos and follow along with lesson checklists.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="page">
+      <div class="page-head">
+        <h2>Available Courses</h2>
+        <input id="search" placeholder="Search courses..." />
+      </div>
+      <div id="courseList" class="cards"></div>
+    </section>
+
+    <!-- COURSE DETAILS -->
+    <section id="courseDetail" class="page">
+      <button id="backToCourses" class="link-btn">← Back to courses</button>
+      <div id="detailWrap" class="detail">
+        <!-- Filled by JS -->
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="page">
+      <h2>Your Progress</h2>
+      <div id="profileSummary" class="profile-grid">
+        <!-- Filled by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© Rakesh — Internship Task UI • Built with HTML/CSS/JS</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
